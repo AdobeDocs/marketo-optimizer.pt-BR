@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8c2e4b17decc42fe5efe36f5bd50ebceacb5d8a1
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '2734'
-ht-degree: 3%
+source-wordcount: '2830'
+ht-degree: 4%
 ---
 # Criar emails e adicioná-los às jornadas
 
-O [!DNL Adobe Marketo Optimizer] traz uma experiência moderna de criação e entrega de email de nível empresarial para os profissionais de marketing B2B, para que você possa criar, publicar e enviar emails de seus programas e jornadas.
+O [!DNL Adobe Marketo Optimizer] fornece uma experiência moderna de criação e entrega de email de nível empresarial para profissionais de marketing B2B, para que você possa criar, publicar e enviar emails de seus programas e jornadas.
 
 Os emails são ativos independentes, portanto, você não precisa de uma jornada para criar um. [Crie um email](#create-email-from-programs) dentro de um programa ou de uma de suas pastas, [publique-o](#publish-email) quando estiver pronto e [envie-o a partir de qualquer jornada nesse programa](#add-email-from-journey).
 
@@ -60,7 +60,7 @@ O estado do email determina a disponibilidade da ação:
 
 Certifique-se de que sua função de usuário inclua as [permissões de produto](../start/permissions-reference.md) a seguir para as tarefas que você executar:
 
-* **[!UICONTROL Exibir Programas B2B]** e **[!UICONTROL Exibir Pastas B2B]** - Exibir os programas e pastas em que os emails residem.
+* **[!UICONTROL Exibir Programas B2B]** e **[!UICONTROL Exibir Pastas B2B]** — Exiba os programas e as pastas em que os emails residem.
 * **[!UICONTROL Exibir Emails B2B]** - Exibir mensagens de email.
 * **[!UICONTROL Gerenciar emails B2B]** - Criar, editar, duplicar, renomear, excluir e publicar emails.
 * **[!UICONTROL Gerenciar Jornadas de Pessoas B2B]** - Adicionar ou substituir ações de email em uma jornada de pessoas. Para acesso somente leitura a jornadas, use **[!UICONTROL Exibir Jornadas de pessoas B2B]**.
@@ -69,7 +69,7 @@ Certifique-se de que sua função de usuário inclua as [permissões de produto]
 Permissões adicionais são necessárias somente se você executar essas tarefas relacionadas de configuração ou envio:
 
 * **[!UICONTROL Gerenciar programas B2B]** - Crie um programa se um ainda não existir.
-* **[!UICONTROL Gerenciar configurações de canais B2B]** e **[!UICONTROL Exibir configurações de email B2B]** - Criar uma configuração de canal de email. Os administradores também precisam **[!UICONTROL Gerenciar configurações de email B2B]** para definir as configurações de entrega de email.
+* **[!UICONTROL Gerenciar configurações de canais B2B]** e **[!UICONTROL Exibir configurações de email B2B]** — Crie uma configuração de canal de email. Os administradores também precisam **[!UICONTROL Gerenciar configurações de email B2B]** para definir as configurações de entrega de email.
 * **[!UICONTROL Publicar Jornadas de pessoas B2B]** - Publique a jornada que envia o email.
 
 Antes de criar um email, confirme o seguinte:
@@ -202,7 +202,7 @@ Um email de rascunho tem três guias: **[!UICONTROL Propriedades]**, **[!UICONTR
 
 1. Clique em **[!UICONTROL Editar corpo do email]** para acessar as ferramentas de design visual e começar a [criar seu conteúdo](../content/email-authoring.md).
 
-   Como alternativa, você pode clicar em **[!UICONTROL Editor de código]** para codificar seu próprio conteúdo em HTML simples. Se você tiver um HTML existente para reutilizar em seu design de email, é possível copiá-lo e colá-lo no editor.
+   Como alternativa, você pode clicar em **[!UICONTROL Editor de código]** para codificar seu próprio conteúdo em HTML simples. Se você tiver um HTML existente para reutilizar no design de email, é possível inseri-lo no editor.
 
 ### Verificar alertas {#alerts}
 
@@ -289,7 +289,7 @@ A duplicata é criada como um rascunho com o mesmo conteúdo e configurações. 
 
 Para enviar um email, adicione-o a uma jornada no mesmo programa. Quando você seleciona um email, o [!DNL Marketo Optimizer] faz uma cópia dele para essa jornada e publica a cópia automaticamente. Os emails vêm da árvore de programas; portanto, [crie e publique o email](#create-email-from-programs) primeiro.
 
-Você pode usar o mesmo email em mais de uma jornada. Cada vez que você a seleciona, uma cópia separada é criada para essa jornada e você pode dar a cada cópia um nome exclusivo.
+Você pode usar o mesmo email em mais de uma jornada. Cada vez que você a seleciona, uma cópia separada é criada para essa jornada e você pode atribuir um nome exclusivo a cada cópia.
 
 ### Selecionar um email para uma ação Enviar email {#select-email-in-journey}
 
@@ -301,7 +301,16 @@ Você pode usar o mesmo email em mais de uma jornada. Cada vez que você a selec
 
    * **[!UICONTROL Escolher um email da árvore de programas]** - Escolha esta opção para usar um email publicado do programa da jornada ou de suas pastas.
 
-   * **[!UICONTROL Usar um email personalizado com IA]** - Escolha esta opção para usar um email gerado com IA. Esses emails são otimizados para que os clientes da caixa de entrada assistida por IA fundamentem seus resumos e respostas em suas ofertas e planos de ação.
+   * **[!UICONTROL Usar um email personalizado com IA]** - Escolha esta opção para usar um email gerado com IA. O email agrupa variantes com base em persona como conteúdo condicional, de modo que cada recipient recebe automaticamente a versão que corresponde ao seu persona quando a jornada o envia.
+
+   As duas fontes de email funcionam de forma diferente em uma jornada:
+
+   | | Email da árvore de programas | Email personalizado por IA |
+   | --- | --- | --- |
+   | Escolhendo | Caixa de diálogo _[!UICONTROL Selecionar email]_, que lista os emails publicados do programa e de suas pastas | _[!UICONTROL Selecione uma caixa de diálogo de email]_ gerado por IA, que lista os emails salvos na Biblioteca de IA |
+   | Configuração de canais | Definido no email selecionado | Selecionado na guia **[!UICONTROL Ações]** depois de clicar em **[!UICONTROL Editar Email]** |
+   | Publicação | Assim que você selecioná-lo | Ao publicar a jornada |
+   | Editando | Somente leitura | Editável com **[!UICONTROL Editar Email]** até que a jornada seja publicada |
 
    ![Executar uma ação - Origem do email](./assets/person-action-node-email-source.png){width="600"}
 
@@ -325,7 +334,7 @@ Você pode usar o mesmo email em mais de uma jornada. Cada vez que você a selec
 
    * **_Email personalizado com IA:_** Na caixa de diálogo _[!UICONTROL Selecionar um email gerado por IA]_, localize e selecione o email personalizado.
 
-     Selecione um email personalizado na lista. A caixa de diálogo lista os _emails personalizados de IA_ armazenados na Biblioteca de IA. Para obter mais informações, consulte Personalizar conteúdo de email por persona.
+     Selecione um email personalizado na lista. A caixa de diálogo lista os _emails personalizados de IA_ armazenados na Biblioteca de IA. Para concluir a configuração do email, incluindo sua configuração de canal, consulte [Saída salva e uso em uma jornada](../agents/personalize-content.md#saved-output).
 
      ![Selecione uma caixa de diálogo de email gerada por IA](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
