@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1440'
 ht-degree: 0%
 ---
 
@@ -85,7 +85,7 @@ Esse fluxo cria um novo email e o personaliza na mesma conversa.
 
 1. **Selecione as seções a serem personalizadas**, como a linha de assunto ou uma seção de corpo, e revise as variantes geradas.
 
-   Regenerar uma variante se ela não couber. O número de coortes de persona não é fixo. Depende do grupo de destino e dos dados.
+   Regenerar uma variante se ela não for adequada. O número de coortes de persona não é fixo. Depende do grupo de destino e dos dados.
 
 1. **Salve o email**.
 
@@ -135,7 +135,7 @@ Selecione **[!UICONTROL Personalizar email]** no menu _Mais_ de um rascunho de e
 
 1. **Revise as variantes geradas.**
 
-   As variantes também podem variar por setor, como um CXO em serviços de saúde versus serviços financeiros. [!DNL Coworker] apresenta uma grade **[!UICONTROL Variantes personalizadas]**, um cartão por coorte personalizada, com uma linha de assunto, título, corpo e uma opção **[!UICONTROL Visualizar]**.
+   As variantes também podem diferir por setor, como um CXO em serviços de saúde versus serviços financeiros. [!DNL Coworker] apresenta uma grade **[!UICONTROL Variantes personalizadas]**, um cartão por coorte personalizada, com uma linha de assunto, título, corpo e uma opção **[!UICONTROL Visualizar]**.
 
    Selecione o ícone _Informações_ em um cartão para ver a insight dessa variante (a persona em que ela se baseia e a insight de envolvimento que a informou) e gerar novamente uma variante, se necessário.
 
@@ -151,11 +151,35 @@ Selecione **[!UICONTROL Personalizar email]** no menu _Mais_ de um rascunho de e
 
 Qualquer que seja o fluxo do qual você comece, a personalização produz um único _email personalizado para IA_ armazenado na Biblioteca de IA. O email contém [conteúdo condicional](../content/conditional-content.md) blocos com chave por persona. Para editar seções, abra-as no [espaço de design visual](../content/email-authoring.md) e para visualizar como é resolvido cada bloco com chave personalizada, use **[!UICONTROL Simular Conteúdo]**.
 
-Para usar o email em uma jornada, adicione um [nó Enviar Email](../marketing/action-nodes.md) e selecione **[!UICONTROL Usar um email personalizado por IA]**.
+O sistema adiciona um email personalizado de IA a uma jornada de forma diferente de um email da árvore de programas. Você a seleciona na Biblioteca de IA dentro do nó _Enviar email_, define uma configuração de canal e a publica ao publicar a jornada.
 
-![Realizar uma ação - Enviar email - Usar um email personalizado com IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. Na tela de jornada, selecione ou adicione um nó [_Executar uma ação_](../marketing/action-nodes.md#add-an-action-node) e defina a **[!UICONTROL Ação Selecionar]** como **[!UICONTROL Enviar email]**.
 
-Em seguida, escolha o email salvo. Aplique sua configuração e regras de negócios ao nó como de costume.
+1. Em _[!UICONTROL Origem do email]_, selecione **[!UICONTROL Usar um email personalizado por IA]** e clique em **[!UICONTROL Selecionar email]**.
+
+   ![Realizar uma ação - Enviar email - Usar um email personalizado com IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. Na caixa de diálogo _[!UICONTROL Selecionar um email gerado por IA]_, marque a caixa de seleção do email desejado e clique em **[!UICONTROL Selecionar]**.
+
+   A caixa de diálogo lista os emails salvos na Biblioteca de IA.
+
+   ![Selecione uma caixa de diálogo de email gerada por IA](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. Nas propriedades do nó, clique em **[!UICONTROL Editar Email]**.
+
+   O nó agora mostra o nome do email, e o email aparece na jornada da árvore de programas com um ícone vermelho porque ainda não foi publicado.
+
+1. Na guia **[!UICONTROL Actions]**, selecione a **[!UICONTROL Configuração de canal de email]**.
+
+   Essa configuração é necessária antes que a jornada possa ser publicada.
+
+   ![Guia Ações com a configuração de canal de email e o email não publicado na jornada da árvore de programas](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. Retorne à jornada e [publique-a](../marketing/person-journeys.md#publish).
+
+Quando a jornada é publicada, o email personalizado de IA é publicado com ele e seu ícone na jornada da árvore de programas muda de vermelho para verde. Se o ícone não for alterado imediatamente, atualize a árvore de programas.
+
+![Ícone de email verde exibido após a publicação da jornada](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## Comportamento de tempo de execução {#run-time-behavior}
 
