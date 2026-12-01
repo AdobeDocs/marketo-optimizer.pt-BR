@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -147,7 +147,7 @@ Selecione **[!UICONTROL Personalizar email]** no menu _Mais_ de um rascunho de e
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Saída salva e uso em uma jornada {#saved-output}
+## Usar saída salva em uma jornada {#saved-output}
 
 Qualquer que seja o fluxo do qual você comece, a personalização produz um único _email personalizado para IA_ armazenado na Biblioteca de IA. O email contém [conteúdo condicional](../content/conditional-content.md) blocos com chave por persona. Para editar seções, abra-as no [espaço de design visual](../content/email-authoring.md) e para visualizar como é resolvido cada bloco com chave personalizada, use **[!UICONTROL Simular Conteúdo]**.
 
