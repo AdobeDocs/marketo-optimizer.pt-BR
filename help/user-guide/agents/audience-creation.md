@@ -1,6 +1,6 @@
 ---
 title: Criar públicos-alvo para programas
-description: Use a habilidade Criação de público no Marketo Otimizer para criar listas de pessoas, adaptar as Smart Lists da Marketo Engage e editar regras de lista no chat.
+description: Use a habilidade de Criação de público-alvo no Marketo Optimizer para criar listas de pessoas, adaptar as Smart Lists da Marketo Engage e editar as regras da lista no chat.
 TQID: 'https://experienceleague.adobe.com/WFfKcQ3zfJmVDGstLmpPbC9iDF5JtBX67-izCC-CNds'
 product_v2:
   - id: a8deb403-4b0c-4f5a-95c6-5e5bedc292ed
@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 43b1b5ba8415d7a7f3291c12c3db4cc333b673c4
 workflow-type: tm+mt
-source-wordcount: 1464
+source-wordcount: '1464'
 ht-degree: 0%
-
 ---
-
 # Criar públicos-alvo para programas
 
 Em [!DNL Adobe Marketo Optimizer], [_listas de pessoas_](../audiences/people-lists.md) definem o público-alvo para jornadas de pessoas — como listas dinâmicas baseadas em filtros que são atualizadas automaticamente ou listas estáticas com associação fixa. Na [interface do chat](./chat-interface.md), a _Criação de Público-Alvo_ [habilidade](./skills.md) cria, adapta e edita listas de pessoas por meio de uma conversa guiada.
